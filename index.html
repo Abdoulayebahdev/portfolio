@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdoulaye Bah — Développement Logiciel & Sécurité Informatique</title>
+  <meta name="description" content="Portfolio d'Abdoulaye Bah, étudiant en Licence 2 Développement Logiciel et Sécurité Informatique à l'UGANC (Conakry), major de promotion, futur ingénieur en cybersécurité.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Applique le thème enregistré avant l'affichage (évite le flash)
+    (function () {
+      document.documentElement.classList.add('js');
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ============ EN-TÊTE ============ -->
+  <header class="top" id="top">
+    <div class="wrap top-inner">
+      <a class="logo" href="#accueil" aria-label="Retour à l'accueil">
+        <span class="logo-prompt">&gt;</span>abdoulaye<span class="logo-dot">.</span>bah<span class="caret" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#profil">Profil</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#competition">Compétitions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Changer de thème">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ ACCUEIL ============ -->
+    <section class="hero wrap" id="accueil">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Futur ingénieur en cybersécurité</p>
+        <div class="hero-id">
+          <div class="avatar">
+            <img src="images/photo.jpg" alt="Photo d'Abdoulaye Bah" width="628" height="775"
+                 onerror="this.closest('.avatar').remove();">
+          </div>
+          <h1>Abdoulaye <span class="grad">Bah</span></h1>
+        </div>
+        <p class="role mono">
+          <span class="muted">$</span> <span id="typed">Futur ingénieur en cybersécurité</span><span class="cursor" aria-hidden="true">▍</span>
+        </p>
+        <p class="lead">
+          Étudiant en Licence 2 <strong>Développement Logiciel et Sécurité Informatique</strong>
+          à l'Université Gamal Abdel Nasser de Conakry (UGANC), <strong>major de ma promotion</strong>.
+          Je construis des applications et je me prépare à me spécialiser en <strong>cybersécurité</strong>.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#projets">Voir mes projets
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn ghost" href="#contact">Me contacter</a>
+          <a class="btn ghost" href="CV_Abdoulaye_BAH.pdf" target="_blank" rel="noopener">Voir mon CV
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <ul class="hero-links" aria-label="Profils en ligne">
+          <li><a href="https://github.com/Abdoulayebahdev" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            Abdoulayebahdev</a></li>
+          <li><span class="chip-link">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            CodinGame : AbdoulayeBah</span></li>
+        </ul>
+      </div>
+
+      <!-- Carte terminal -->
+      <div class="terminal reveal" role="img" aria-label="Fenêtre de terminal présentant Abdoulaye Bah">
+        <div class="term-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="term-title mono">abdoulaye@uganc: ~</span>
+        </div>
+        <div class="term-body mono">
+          <p><span class="ok">➜</span> <span class="cmd">whoami</span></p>
+          <p class="out">abdoulaye_bah — étudiant L2 DLSI</p>
+          <p><span class="ok">➜</span> <span class="cmd">cat rang.txt</span></p>
+          <p class="out"><span class="hl">1er / 89</span> — Major de promotion (L1)</p>
+          <p><span class="ok">➜</span> <span class="cmd">ls stack/</span></p>
+          <p class="out">python/ &nbsp;c/ &nbsp;java/ &nbsp;cpp/ &nbsp;web/ &nbsp;sql/</p>
+          <p><span class="ok">➜</span> <span class="cmd">echo $OBJECTIF</span></p>
+          <p class="out">Cybersécurité 🔒</p>
+          <p><span class="ok">➜</span> <span class="blink">▍</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHIFFRES CLÉS ============ -->
+    <section class="stats wrap" aria-label="Chiffres clés">
+      <div class="stat reveal">
+        <p class="stat-num"><span class="count" data-to="7.94" data-dec="2">7.94</span><small>/10</small></p>
+        <p class="stat-label">Moyenne en Licence 1<br><span>Mention Bien</span></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat-num"><span class="count" data-to="1" data-dec="0">1</span><sup>er</sup><small>/89</small></p>
+        <p class="stat-label">Classement universitaire<br><span>Major de promotion</span></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat-num"><span class="count" data-to="13.78" data-dec="2">13.78</span><small>/20</small></p>
+        <p class="stat-label">Baccalauréat Sciences Math.<br><span>Mention Assez Bien</span></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat-num"><span class="count" data-to="7" data-dec="0">7</span><small> puzzles</small></p>
+        <p class="stat-label">Résolus sur CodinGame<br><span>+ médaille de bronze</span></p>
+      </div>
+    </section>
+
+    <!-- ============ PROFIL ============ -->
+    <section class="wrap block" id="profil">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">01 // profil</p>
+        <h2>Qui suis-je ?</h2>
+      </header>
+      <div class="profil-grid">
+        <div class="profil-text reveal">
+          <p>
+            Étudiant en deuxième année de Licence <strong>Développement Logiciel et Sécurité Informatique</strong>
+            à l'Université Gamal Abdel Nasser de Conakry, je suis passionné par l'informatique depuis toujours.
+          </p>
+          <p>
+            J'ai acquis de solides bases en <strong>algorithmique</strong>, <strong>programmation</strong>,
+            <strong>bases de données</strong> et <strong>développement web</strong>, confirmées par mon rang
+            de <mark>major de promotion (1er sur 89)</mark> en Licence 1.
+          </p>
+          <p>
+            Mon objectif : approfondir mes compétences et devenir <strong>ingénieur en cybersécurité</strong>.
+          </p>
+        </div>
+        <ul class="facts reveal">
+          <li><span class="mono k">localisation</span><span>Sonfonia, Conakry, Guinée</span></li>
+          <li><span class="mono k">université</span><span>UGANC</span></li>
+          <li><span class="mono k">niveau</span><span>Licence 2 (en cours)</span></li>
+          <li><span class="mono k">langues</span><span>Français · Anglais (B1)</span></li>
+          <li><span class="mono k">objectif</span><span>Cybersécurité</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============ -->
+    <section class="wrap block" id="parcours">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">02 // parcours</p>
+        <h2>Formation</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="tl-item reveal">
+          <div class="tl-dot live" aria-hidden="true"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="badge live">En cours</span>
+              <span class="mono muted">2026 – 2027 · UGANC</span>
+            </div>
+            <h3>Licence 2 — Développement Logiciel et Sécurité Informatique</h3>
+            <p class="muted">Principaux enseignements du semestre 3 :</p>
+            <ul class="tags">
+              <li>Bases de données</li><li>Réseaux informatiques</li><li>MySQL</li>
+              <li>HTML / CSS / JS</li><li>Calcul numérique</li><li>Oracle 1</li>
+              <li>POO en C++</li><li>Applications de bureau</li><li>Design Patterns (Java)</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="badge gold">Major · 1er / 89</span>
+              <span class="mono muted">2025 – 2026 · UGANC</span>
+            </div>
+            <h3>Licence 1 — Développement Logiciel et Sécurité Informatique</h3>
+            <div class="grades">
+              <div><span class="mono muted">Semestre 1</span><strong>7.61 / 10</strong></div>
+              <div><span class="mono muted">Semestre 2</span><strong>8.27 / 10</strong></div>
+              <div class="best"><span class="mono muted">Annuelle</span><strong>7.94 / 10</strong><em>Mention Bien</em></div>
+            </div>
+            <ul class="tags">
+              <li>Algorithmique</li><li>Python</li><li>Langage C</li><li>Algèbre</li><li>Logique</li>
+              <li>Architecture des ordinateurs</li><li>Conception des SI sécurisés (MERISE)</li>
+              <li>Probabilités</li><li>Statistiques</li><li>Sécurité informatique</li>
+              <li>Analyse numérique</li><li>Structures de données</li>
+              <li>Recherche opérationnelle</li><li>Théorie des graphes</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="badge">Mention Assez Bien</span>
+              <span class="mono muted">Session 2025 · Centre : Collège Konkola, Labé</span>
+            </div>
+            <h3>Baccalauréat unique — Sciences Mathématiques</h3>
+            <div class="grades">
+              <div><span class="mono muted">Total</span><strong>248 pts</strong></div>
+              <div><span class="mono muted">Coefficients</span><strong>18</strong></div>
+              <div class="best"><span class="mono muted">Moyenne</span><strong>13.78 / 20</strong><em>Mention Assez Bien</em></div>
+            </div>
+            <ul class="tags">
+              <li>Mathématiques</li><li>Physique</li><li>Chimie</li><li>Français</li>
+              <li>Anglais</li><li>Économie</li><li>Philosophie</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="badge gold">Major · 1er / 52</span>
+              <span class="mono muted">2024 – 2025 · G.S. Siradiou Diallo, Labé</span>
+            </div>
+            <h3>Terminale — Sciences Mathématiques</h3>
+            <div class="grades">
+              <div><span class="mono muted">Semestre 1</span><strong>15.73 / 20</strong></div>
+              <div><span class="mono muted">Semestre 2</span><strong>14.71 / 20</strong></div>
+              <div class="best"><span class="mono muted">Annuelle</span><strong>15.22 / 20</strong><em>1er sur 52</em></div>
+            </div>
+            <p class="muted">Classé <strong class="ink">1er</strong> aux deux semestres. Meilleures notes : Maths 18.44, Chimie 17.26, Anglais 17.17.</p>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="badge gold">Major · 1er / 54</span>
+              <span class="mono muted">2023 – 2024 · G.S. Siradiou Diallo, Labé</span>
+            </div>
+            <h3>12ème année — Sciences Mathématiques</h3>
+            <div class="grades">
+              <div><span class="mono muted">Semestre 1</span><strong>15.31 / 20</strong></div>
+              <div><span class="mono muted">Semestre 2</span><strong>16.04 / 20</strong></div>
+              <div class="best"><span class="mono muted">Annuelle</span><strong>15.68 / 20</strong><em>1er sur 54</em></div>
+            </div>
+            <p class="muted">Meilleures notes : Chimie 18.04, Maths 17.62, Anglais 17.56.</p>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="badge gold">Major · 1er / 11</span>
+              <span class="mono muted">2022 – 2023 · G.S. Siradiou Diallo, Labé</span>
+            </div>
+            <h3>11ème année — Sciences Mathématiques</h3>
+            <div class="grades">
+              <div><span class="mono muted">Semestre 1</span><strong>16.42 / 20</strong></div>
+              <div><span class="mono muted">Semestre 2</span><strong>15.30 / 20</strong></div>
+              <div class="best"><span class="mono muted">Annuelle</span><strong>15.86 / 20</strong><em>1er sur 11</em></div>
+            </div>
+            <p class="muted">Classé <strong class="ink">1er</strong> aux deux semestres. Meilleures notes : Maths 18.24, Anglais 18.20, Chimie 17.42.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="wrap block" id="competences">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">03 // compétences</p>
+        <h2>Ma boîte à outils</h2>
+      </header>
+
+      <div class="skills">
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Programmation</h3>
+          <ul class="chips">
+            <li>Python</li><li>Langage C</li><li>Java</li><li>C++</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Développement web</h3>
+          <ul class="chips">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Bases de données</h3>
+          <ul class="chips">
+            <li>MySQL</li><li>Oracle</li><li>SQLite3</li><li>MERISE</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 7.5l3 8M16 7.5l-3 8M8.5 6h7" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Fondements</h3>
+          <ul class="chips">
+            <li>Algorithmique</li><li>Structures de données</li><li>Algèbre</li><li>Probabilités</li><li>Théorie des graphes</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Outils</h3>
+          <ul class="chips">
+            <li>Git</li><li>GitHub</li><li>VS Code</li><li>CMake</li><li>SFML</li><li>Tkinter</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal accent">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Sécurité &amp; réseaux</h3>
+          <ul class="chips">
+            <li>Sécurité informatique</li><li>Réseaux informatiques</li><li>SI sécurisés</li>
+          </ul>
+          <p class="skill-note mono">→ spécialisation visée</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="wrap block" id="projets">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">04 // projets</p>
+        <h2>Ce que j'ai construit</h2>
+      </header>
+
+      <div class="projects">
+        <article class="project wide reveal">
+          <figure class="project-shot">
+            <img src="images/drone-mission.png" alt="Capture de la simulation : le drone en vol stationnaire au-dessus d'une zone agricole, avec le panneau batterie, altitude et journal" width="1280" height="720" loading="lazy">
+          </figure>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-idx mono">01</span>
+              <span class="badge gold">Projet phare</span>
+            </div>
+            <h3>Simulation de drone agricole</h3>
+            <p>
+              Simulation graphique d'un drone de surveillance agricole au service de la Guinée, qui survole
+              une exploitation représentée par une carte de 10 × 10 cases. Je pilote le drone au clavier ou je le lance en mission automatique.
+            </p>
+            <ul class="features">
+              <li>Machine à <strong>9 états</strong> (repos, vol, mission, retour, recharge, défaut…) aux transitions contrôlées</li>
+              <li>Plus court chemin par <strong>BFS</strong> en évitant obstacles et zones interdites</li>
+              <li>Gestion de la batterie : retour anticipé à la base, descente d'urgence en cas de panne</li>
+              <li>Quadricoptère animé : montée, virages et déplacements progressifs</li>
+              <li>Architecture POO en 4 classes, logique séparée de l'interface et <strong>59 tests réussis</strong></li>
+            </ul>
+            <ul class="tags"><li>C++17</li><li>POO</li><li>SFML 3</li><li>CMake</li><li>BFS</li></ul>
+          </div>
+        </article>
+
+        <article class="project wide reveal">
+          <div class="project-gallery">
+            <figure class="project-shot">
+              <img id="sm-main" src="images/supermarche-tableau-de-bord.png" alt="Supermarché Pro : tableau de bord avec le nombre de produits, le stock, les ventes, le chiffre d'affaires et les dernières ventes" width="1240" height="700" loading="lazy">
+            </figure>
+            <div class="shot-thumbs" role="group" aria-label="Autres écrans de Supermarché Pro">
+              <button type="button" class="active" data-src="images/supermarche-tableau-de-bord.png" data-alt="Supermarché Pro : tableau de bord"><img src="images/supermarche-tableau-de-bord.png" alt="" loading="lazy"><span>Tableau de bord</span></button>
+              <button type="button" data-src="images/supermarche-caisse.png" data-alt="Supermarché Pro : écran de caisse avec le panier et le total à payer"><img src="images/supermarche-caisse.png" alt="" loading="lazy"><span>Caisse</span></button>
+              <button type="button" data-src="images/supermarche-produits.png" data-alt="Supermarché Pro : liste des produits, ceux en stock faible surlignés en rouge"><img src="images/supermarche-produits.png" alt="" loading="lazy"><span>Produits</span></button>
+              <button type="button" data-src="images/supermarche-statistiques.png" data-alt="Supermarché Pro : statistiques et produits les plus vendus"><img src="images/supermarche-statistiques.png" alt="" loading="lazy"><span>Statistiques</span></button>
+            </div>
+          </div>
+          <div class="project-body">
+          <div class="project-top">
+            <span class="project-idx mono">02</span>
+            <span class="badge">Application de bureau</span>
+          </div>
+          <h3>Supermarché Pro — gestion de supermarché</h3>
+          <p>
+            Application de bureau complète (près de 3 000 lignes de Python) pour gérer l'activité d'un
+            supermarché, avec une base SQLite de 6 tables.
+          </p>
+          <ul class="features">
+            <li>Connexion avec rôles <strong>administrateur</strong> et <strong>caissier</strong> : chaque rôle voit ses propres menus, et un caissier ne voit que ses ventes</li>
+            <li>Gestion des produits (recherche par code, nom ou catégorie), des clients, des fournisseurs et des utilisateurs</li>
+            <li><strong>Caisse</strong> avec panier, calcul de la monnaie et facture enregistrée en fichier</li>
+            <li><strong>Alertes de stock</strong> sous un seuil, tableau de bord, chiffre d'affaires et top 10 des produits vendus</li>
+            <li>Requêtes SQL paramétrées, qui protègent contre l'<strong>injection SQL</strong></li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Tkinter</li><li>SQLite3</li><li>SQL</li></ul>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-idx mono">03</span>
+          </div>
+          <figure class="project-shot duo">
+            <img src="images/calculatrice.png" alt="Super Calculatrice : deux champs de saisie, quatre boutons d'opération, le résultat 15000 et l'historique des calculs" width="400" height="650" loading="lazy">
+            <img src="images/calculatrice-table.png" alt="Fenêtre de la table de multiplication de 7" width="300" height="450" loading="lazy">
+          </figure>
+          <h3>Calculatrice graphique</h3>
+          <p>
+            « Super Calculatrice » avec interface graphique en Python et Tkinter.
+          </p>
+          <ul class="features">
+            <li>Addition, soustraction, multiplication et division</li>
+            <li>Gestion des erreurs : saisie invalide, division par zéro, résultat trop grand</li>
+            <li>Accepte la virgule (2,5) et affiche 0.1 + 0.2 = 0.3 sans erreur d'arrondi</li>
+            <li>Table de multiplication d'un nombre dans une fenêtre dédiée</li>
+            <li>Historique des calculs avec défilement et bouton d'effacement</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-idx mono">04</span>
+            <span class="badge">Travail d'équipe</span>
+          </div>
+          <h3>Site web collaboratif</h3>
+          <p>
+            Création d'un site web en groupe avec deux camarades. Ce projet m'a permis de renforcer mes
+            compétences en intégration web et d'apprendre à collaborer sur un projet informatique.
+          </p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+        </article>
+      </div>
+
+      <p class="more reveal">
+        Retrouvez mon code sur
+        <a href="https://github.com/Abdoulayebahdev" target="_blank" rel="noopener">github.com/Abdoulayebahdev ↗</a>
+      </p>
+    </section>
+
+    <!-- ============ COMPÉTITIONS ============ -->
+    <section class="wrap block" id="competition">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">05 // programmation compétitive</p>
+        <h2>Compétitions</h2>
+      </header>
+
+      <div class="comp-grid">
+        <article class="comp reveal">
+          <div class="medal" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="56" height="56"><path d="M16 4h6l4 12h-6zM32 4h-6l-4 12h6z" fill="currentColor" opacity=".45"/><circle cx="24" cy="30" r="13" fill="none" stroke="currentColor" stroke-width="3"/><text x="24" y="35" text-anchor="middle" font-size="13" font-weight="800" fill="currentColor" font-family="sans-serif">3</text></svg>
+          </div>
+          <div>
+            <h3>CodinGame</h3>
+            <p><strong>Médaille de bronze</strong> en combat de bots.</p>
+            <p class="muted">7 puzzles algorithmiques résolus : 5 en Python 3 et 2 en langage C.</p>
+            <div class="bar" role="img" aria-label="5 puzzles en Python, 2 en C">
+              <span class="bar-py" style="--w: 71.4%">Python · 5</span>
+              <span class="bar-c" style="--w: 28.6%">C · 2</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="comp reveal">
+          <div class="medal trophy" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="56" height="56"><path d="M14 6h20v10a10 10 0 0 1-20 0V6Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M14 10H7v3a7 7 0 0 0 7 7M34 10h7v3a7 7 0 0 1-7 7M24 26v8M16 42h16M19 42l1-8h8l1 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3>ODC MEA Champion 2026</h3>
+            <p>Participation à la <strong>phase nationale</strong> dans l'épreuve de combat de bots.</p>
+            <p class="muted">En équipe de trois personnes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ AMBITIONS ============ -->
+    <section class="wrap block" id="ambitions">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">06 // ambitions</p>
+        <h2>Ma feuille de route</h2>
+      </header>
+
+      <ol class="roadmap">
+        <li class="reveal done"><span class="rm-step mono">✓</span><h3>Licence 1</h3><p>Major de promotion, mention Bien</p></li>
+        <li class="reveal now"><span class="rm-step mono">●</span><h3>Licence 2</h3><p>Développement logiciel, réseaux, BDD</p></li>
+        <li class="reveal"><span class="rm-step mono">→</span><h3>Licence 3</h3><p>Consolider mes bases en informatique</p></li>
+        <li class="reveal"><span class="rm-step mono">→</span><h3>Master Cybersécurité</h3><p>Sécurité des systèmes et des données</p></li>
+        <li class="reveal goal"><span class="rm-step mono">★</span><h3>Ingénieur</h3><p>en cybersécurité</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="wrap block contact" id="contact">
+      <header class="sec-head reveal">
+        <p class="sec-num mono">07 // contact</p>
+        <h2>Travaillons ensemble</h2>
+      </header>
+
+      <p class="contact-lead reveal">Une question, une opportunité ou un projet ? Écrivez-moi :</p>
+      <div class="mail-row reveal">
+        <a class="mail" href="mailto:baha75615@gmail.com">baha75615@gmail.com</a>
+        <button class="copy-btn mono" id="copyMail" type="button" data-mail="baha75615@gmail.com">copier</button>
+      </div>
+      <div class="cta cv-row reveal">
+        <a class="btn" href="CV_Abdoulaye_BAH.pdf" target="_blank" rel="noopener">Voir mon CV (PDF)
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn ghost cv" href="CV_Abdoulaye_BAH.pdf" download="CV_Abdoulaye_BAH.pdf">Télécharger
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="contacts">
+        <a class="contact-card reveal" href="tel:+224610201852">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <span><span class="mono muted">téléphone</span><strong>+224 610 20 18 52</strong></span>
+        </a>
+        <a class="contact-card reveal" href="https://github.com/Abdoulayebahdev" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          <span><span class="mono muted">github</span><strong>Abdoulayebahdev</strong></span>
+        </a>
+        <div class="contact-card reveal">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><span class="mono muted">codingame</span><strong>AbdoulayeBah</strong></span>
+        </div>
+        <div class="contact-card reveal">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <span><span class="mono muted">adresse</span><strong>Sonfonia, Conakry, Guinée</strong></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p>© <span id="year">2026</span> Abdoulaye Bah — Conçu et codé à la main en HTML, CSS &amp; JavaScript.</p>
+      <a class="mono" href="#accueil">↑ haut de page</a>
+    </div>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
